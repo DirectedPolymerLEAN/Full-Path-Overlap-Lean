@@ -2,6 +2,8 @@
 
 **Lean formalization by Zi’an Li, Rongfeng Sun, Ran Wei and Hang Zhang**
 
+[**Read the mathematical guide**](docs/guide/README.md) for the 16 numbered results and four remarks, with their assumptions and links to the Lean statements and proofs. For the interactive diagrams and searchable index of all 201 declarations, download a ZIP of the [default branch](https://github.com/DirectedPolymerLEAN/Full-Path-Overlap-Lean), extract it and open `docs/guide/index.html` in a browser. The `v1.0.0` tag predates this guide.
+
 [Results and remarks in the paper](docs/PAPER.md) · [Complete Lean index](docs/INDEX.md) · [Proof sources and conventions](docs/SOURCES.md) · [Credits](CREDITS.md)
 
 This companion formalizes the mathematical results in *Full-path overlap for directed polymers in strong disorder*. The [table](docs/PAPER.md) connects the paper’s numbered results and remarks to the corresponding Lean declarations. A single passage can require several declarations. Some formal proofs use a different argument.

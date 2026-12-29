@@ -1,0 +1,365 @@
+{
+  "project": "Full-Path-Overlap-Lean",
+  "status": "Full-path overlap for directed polymers in strong disorder by Zi’an Li, Rongfeng Sun, Ran Wei and Hang Zhang. The 36-page copy prepared for arXiv submission on 29 December 2026 contains 16 numbered results and four numbered remarks. These correspond to 23 Lean declarations in Full-Path-Overlap-Lean, separate from the 518 library entries. Check page numbers again in the posted version.",
+  "reader_import": "PathOverlap",
+  "numbered": [
+    {
+      "id": "paper-1-1",
+      "label": "Proposition 1.1",
+      "names": [
+        "LeanPractice.PathOverlap.strong_disorder_iff_normalized_free_energy_neg"
+      ],
+      "page": 3,
+      "title": "Strong disorder and negative normalized free energy",
+      "reading": [
+        "Under (1.6), for every admissible $β>0$, strong disorder holds if and only if $F(β)<0$. This includes a right endpoint where the exponential moment is finite at $β$ and infinite at every larger inverse temperature.",
+        "Appendix A adapts the argument of Junk and Lacoin. For the direction from negative free energy to strong disorder, the almost sure limit of the logarithm of $W_N$ divided by $N$ is $F(β)$. If this limit is negative, $W_N$ tends to zero almost surely."
+      ]
+    },
+    {
+      "id": "paper-1-2",
+      "label": "Theorem 1.2",
+      "names": [
+        "LeanPractice.PathOverlap.full_path_overlap"
+      ],
+      "page": 4,
+      "title": "Full-path overlap",
+      "reading": [
+        "Fix $β>0$. Suppose either $λ(β)=∞$, or (1.6) holds, $β$ is admissible and strong disorder holds. In the first case there is no additional moment assumption.",
+        "Fix $0<η≤1$. Given any $ε>0$, one can choose $δ>0$ so that for all sufficiently large $N$, the following holds with probability at least $1−ε$ over the disorder. Every interval $I$ of length at least $ηN$ satisfies $R_{N,I}^ω>δ$. The threshold may depend on $η$ and $ε$. The statement concerns the expected overlap in the given environment.",
+        "In the other direction, under (1.6) at admissible $β$ with $F(β)=0$, the disorder mean $𝔼[R_N^ω]$ tends to zero as $N$ tends to infinity."
+      ]
+    },
+    {
+      "id": "paper-1-3",
+      "label": "Theorem 1.3",
+      "names": [
+        "LeanPractice.PathOverlap.exists_favorite_paths"
+      ],
+      "page": 5,
+      "scope": "For a given sampled path, one favorite path must work on all eligible intervals.",
+      "title": "A finite collection of favorite paths",
+      "reading": [
+        "Assume either hypothesis of Theorem 1.2 that gives positive overlap. Fix $0<η<1$ and $0<ε<1$. There are deterministic integers $J,N_0$ and a number $δ>0$ such that the following holds for every $N≥N_0$.",
+        "With probability at least $1−ε$ over the disorder, one can choose $J$ nearest-neighbor paths from the origin. With polymer probability at least $1−ε$, a sampled path overlaps one of these paths by at least $δ$ on every interval of length at least $ηN$.",
+        "The collection may depend on the environment and $N$. The choice within it may depend on the sampled path. That one choice must work on all the intervals."
+      ]
+    },
+    {
+      "id": "paper-1-4",
+      "label": "Remark 1.4",
+      "names": [
+        "LeanPractice.PathOverlap.scaling_limit_has_atomic_marginals"
+      ],
+      "page": 5,
+      "scope": "The subsequence is deterministic. Convergence of the random path laws is in distribution.",
+      "title": "Atoms in the time marginals of a scaling limit",
+      "reading": [
+        "Under either positive-overlap hypothesis of Theorem 1.2, interpolate paths linearly, divide time by $N$ and divide space by any deterministic $a_N>0$ tending to infinity. Suppose the random polymer laws converge in distribution along a deterministic subsequence to a random law $Q$ on continuous paths in $ℝ^d$ over $[0,1]$. The path space has the uniform topology and the space of laws has the weak topology.",
+        "Almost surely, the set of times at which the time marginal of $Q$ has an atom has positive Lebesgue measure. This rules out Wiener measure as a limit. Existence of a subsequential limit is an assumption."
+      ]
+    },
+    {
+      "id": "paper-2-1",
+      "label": "Proposition 2.1",
+      "names": [
+        "LeanPractice.PathOverlap.small_conditional_overlap_probability_tendsto_zero"
+      ],
+      "page": 8,
+      "title": "Small conditional overlap when the exponential moment is infinite",
+      "reading": [
+        "Suppose $λ(β)=∞$. For fixed $0<η≤1$, under the joint law the probability that some interval of length at least $ηN$ has $r_{N,I}^ω(S)≤δ$ tends to zero as $δ$ decreases to zero, uniformly over every $N≥1$. The minimum over intervals is taken before averaging over paths and disorder."
+      ]
+    },
+    {
+      "id": "paper-2-2",
+      "label": "Lemma 2.2",
+      "names": [
+        "LeanPractice.PathOverlap.small_visit_probability_disorder_bound"
+      ],
+      "page": 8,
+      "title": "Small visit probabilities and bounded site values",
+      "reading": [
+        "Suppose $λ(β)=∞$ and fix a real number $K$. At the site visited by the sampled path at time $k$, consider the event that the disorder is at most $K$ and that the polymer probability of visiting that site is at most $u$. For $0<u<1$, its joint probability is bounded by a function of $u$ tending to zero as $u$ decreases to zero, uniformly over $N≥1$ and $1≤k≤N$."
+      ]
+    },
+    {
+      "id": "paper-2-3",
+      "label": "Lemma 2.3",
+      "names": [
+        "LeanPractice.PathOverlap.large_disorder_path_fraction_tendsto_zero"
+      ],
+      "page": 8,
+      "title": "Few visits to very large disorder along any path",
+      "reading": [
+        "For each environment, maximize the fraction of times with disorder above $K$ over all length-$N$ nearest-neighbor paths from the origin. The expectation of this maximum tends to zero as $K$ tends to infinity, uniformly over $N≥1$. This estimate only needs the independent, identically distributed real disorder."
+      ]
+    },
+    {
+      "id": "paper-3-1",
+      "label": "Proposition 3.1",
+      "names": [
+        "LeanPractice.PathOverlap.strict_free_energy_derivative_gap"
+      ],
+      "page": 10,
+      "scope": "The claim concerns the right derivative at an interior inverse temperature. It does not assert differentiability everywhere.",
+      "title": "A strict gap between the free energy derivatives",
+      "reading": [
+        "Assume (1.6). At any positive interior $β$ with $F(β)<0$, the right derivative of the original free energy satisfies $f′_+(β)<λ′(β)$. Equivalently, $F′_+(β)<0$. The statement does not assume differentiability of $f$ at $β$."
+      ]
+    },
+    {
+      "id": "paper-3-2",
+      "label": "Lemma 3.2",
+      "names": [
+        "LeanPractice.PathOverlap.expected_full_path_overlap_le_neg_normalized_free_energy_deriv"
+      ],
+      "page": 11,
+      "title": "The derivative bound for expected overlap",
+      "reading": [
+        "Assume (1.6). Fix a closed interval $I=[β_−,β_+]$ of positive length strictly inside the positive domain of $λ$. There is a constant $c>0$, depending only on the disorder law and $I$, such that $−F_N′(β)≥c𝔼[R_N^ω]$ for every $β∈I$, dimension $d≥1$ and horizon $N≥1$. Here $I$ is an interval of inverse temperatures."
+      ]
+    },
+    {
+      "id": "paper-3-3",
+      "label": "Lemma 3.3",
+      "names": [
+        "LeanPractice.PathOverlap.neg_normalized_free_energy_le_expected_overlap_average"
+      ],
+      "page": 12,
+      "title": "Bounding the free energy by an average over horizons",
+      "reading": [
+        "Under the assumptions of Lemma 3.2, fix $ε>0$. Then $−F_N(β)$ is at most $ε$ plus a constant times the arithmetic mean of $𝔼[R_n^ω]$ over $n=1,…,N$. The constant depends only on the disorder law, the interval of inverse temperatures and $ε$. The bound holds throughout the interval and for every dimension and horizon.",
+        "Each term uses the whole polymer of length $n$. One changes the horizon when passing from one term to the next."
+      ]
+    },
+    {
+      "id": "paper-3-4",
+      "label": "Remark 3.4",
+      "names": [
+        "LeanPractice.PathOverlap.neg_normalized_free_energy_le_overlap_average_of_double_moment",
+        "LeanPractice.PathOverlap.neg_normalized_free_energy_le_overlap_average_of_neg"
+      ],
+      "page": 13,
+      "title": "Two ways to remove the additive error",
+      "reading": [
+        "Keep (1.6). For fixed dimension and a fixed positive interior $β$ with $F(β)<0$, choose $ε=−F(β)/2$ in Lemma 3.3. Since $F_N(β)≤F(β)$, the error can be absorbed into the left side. The resulting constant is uniform in $N$.",
+        "Alternatively, in the setting of Lemma 3.2 suppose $λ(2β_+)<∞$. Then the bound without the additive error holds uniformly over the whole interval, dimensions and horizons, including when $F(β)=0$."
+      ]
+    },
+    {
+      "id": "paper-3-5",
+      "label": "Lemma 3.5",
+      "names": [
+        "LeanPractice.PathOverlap.weighted_sum_log_defect_countable",
+        "LeanPractice.PathOverlap.weighted_sum_log_integrable_countable",
+        "LeanPractice.PathOverlap.weighted_sum_normalization_countable"
+      ],
+      "page": 14,
+      "title": "The expected logarithm of a weighted sum",
+      "reading": [
+        "Assume (1.6) and take the interval of inverse temperatures of Lemma 3.2. Let $π$ be a finite or countable probability vector and let $Y_{β,i}$ be independent copies of the normalized weight. Put $Z=∑_i π_iY_{β,i}$ and $q_i=π_iY_{β,i}/Z$.",
+        "For each $ε>0$ there is a finite $C>0$ such that $0≤−𝔼[log Z]≤ε+C𝔼[∑_i q_i^2]$. The same constant works for every such vector and every $β$ in the interval. Almost surely $Z$ is positive and finite and the $q_i$ sum to one. Also $𝔼[Z]=1$, the logarithm is integrable and the sum of squares is at most one almost surely."
+      ]
+    },
+    {
+      "id": "paper-3-6",
+      "label": "Remark 3.6",
+      "names": [
+        "LeanPractice.PathOverlap.bounded_disorder_free_energy_comparison_and_right_derivative"
+      ],
+      "page": 16,
+      "title": "Junk’s comparison for bounded disorder",
+      "reading": [
+        "Assume (1.6) and bounded disorder. On any fixed compact interval of positive inverse temperatures there are $c,r>0$ such that for $β,β′$ in the interval with $0<β′−β≤r$, the factor $ρ=1−c(β′−β)$ lies in $(0,1)$ and $F(β)≥ρF(β′)$. The constants work in all dimensions.",
+        "To include the upper endpoint, choose the constants on a slightly larger compact interval of positive inverse temperatures. Then for every $β$ in the original interval and all sufficiently small $h>0$, the comparison with $β′=β+h$ gives $(F(β+h)−F(β))/h≤cF(β+h)$.",
+        "The right derivative exists because $f$ is convex and $λ$ is differentiable. Letting $h$ decrease to zero and using continuity of $F$ gives $F′_+(β)≤cF(β)<0$ whenever $F(β)<0$.",
+        "The paper derives the comparison from Junk’s results and then deduces the derivative bound. The Lean proof first obtains a derivative estimate on the larger interval and then uses it to prove the comparison."
+      ]
+    },
+    {
+      "id": "paper-4-1",
+      "label": "Lemma 4.1",
+      "names": [
+        "LeanPractice.PathOverlap.interval_partition_log_ratio_tendsto_free_energy_difference"
+      ],
+      "page": 18,
+      "title": "Changing the inverse temperature on one interval",
+      "reading": [
+        "Assume (1.6) and fix $β,t$ such that $β$ and $β+t$ are positive interior points. Change the inverse temperature to $β+t$ only on a time interval $I$. Take the logarithm of the ratio of the modified partition function to the original one and divide by $|I|$.",
+        "For each fixed $0<η_0≤1$, this quantity converges to $f(β+t)−f(β)$ in mean as $N$ tends to infinity, uniformly over intervals of length at least $η_0N$. The supremum is taken over the expected absolute errors."
+      ]
+    },
+    {
+      "id": "paper-4-2",
+      "label": "Lemma 4.2",
+      "names": [
+        "LeanPractice.PathOverlap.path_interval_disorder_upper_and_concentration"
+      ],
+      "page": 20,
+      "title": "The average disorder seen by a polymer path",
+      "reading": [
+        "Assume (1.6) at a positive interior $β$. Fix $0<η_0≤1$ and $ε>0$. Average the disorder visited by the sampled path on an interval $I$. Subtract $f′_+(β)+ε$ from this average and take the positive part. The joint expectation of the result tends to zero as $N$ tends to infinity, uniformly over $|I|≥η_0N$.",
+        "If $f$ is differentiable at $β$, the joint probability that the average differs from $f′(β)$ by more than $ε$ also tends to zero, with the same uniformity."
+      ]
+    },
+    {
+      "id": "paper-4-3",
+      "label": "Proposition 4.3",
+      "names": [
+        "LeanPractice.PathOverlap.small_conditional_overlap_probability_polynomial_bound"
+      ],
+      "page": 20,
+      "title": "A power bound for small conditional overlap",
+      "reading": [
+        "Assume (1.6) at a positive interior $β$ with $F(β)<0$. There are $0<a<1$ and a finite $C$ depending only on dimension, $β$ and the disorder law.",
+        "Fix $0<η_0≤1$ and $0<δ≤1$. For each $N$, take the supremum over intervals $|I|≥η_0N$ of the joint probability that $r_{N,I}^ω(S)≤δ$. The limit superior as $N$ tends to infinity is at most $Cδ^a$. Here each interval gives a separate probability. Proposition 2.1 bounds the probability of the union over intervals in a different regime."
+      ]
+    },
+    {
+      "id": "paper-4-4",
+      "label": "Lemma 4.4",
+      "names": [
+        "LeanPractice.PathOverlap.one_variable_weighted_disorder_bound"
+      ],
+      "page": 23,
+      "title": "A bound after averaging over one disorder variable",
+      "reading": [
+        "Fix admissible $β>0$. Here $Y=e^{βω}$ is the unnormalized weight. Take a Borel function $g$ with $𝔼[(1+Y)|g(ω)|]<∞$ and put $m=𝔼[Yg(ω)]/𝔼[Y]$.",
+        "For $α,c∈[0,1]$, set $Q=αY/(1−α+αY)$. Define $V$ by dividing $Y$ by the product of $(1−α+αY)^{1−a}$ and $(1−c+cY)^a$.",
+        "For every $ε>0$ there are $0<a_0<1$ and a finite $K$ such that $𝔼[V(m−g(ω))]≤ε𝔼[V]+K𝔼[VQ]$ for all $0≤a≤a_0$ and every $α,c∈[0,1]$."
+      ]
+    },
+    {
+      "id": "paper-4-5",
+      "label": "Corollary 4.5",
+      "names": [
+        "LeanPractice.PathOverlap.small_conditional_overlap_probability_polynomial_bound_of_integrable_path_observable"
+      ],
+      "page": 24,
+      "scope": "The observable on paths is Borel measurable.",
+      "title": "A criterion using an observable of the disorder",
+      "reading": [
+        "Fix admissible $β>0$ and a Borel function $g$ with $𝔼[(1+Y_β)|g(ω)|]<∞$. Put $m_g=𝔼[Y_βg(ω)]$. Let $H_{I,g}^ω$ be the average of $g$ applied to the disorder along the sampled path on $I$.",
+        "Suppose there is a single $κ>0$ such that, for every fixed $0<η_0≤1$, the joint expectation of the positive part of $H_{I,g}^ω−m_g+κ$ tends to zero as $N$ tends to infinity, uniformly over $|I|≥η_0N$.",
+        "Then the bound of Proposition 4.3 holds for each fixed $η_0,δ∈(0,1]$, with $a,C$ depending only on the model, $g$ and $κ$. The proof at the boundary of the moment domain uses a bounded observable."
+      ]
+    },
+    {
+      "id": "paper-A-1",
+      "label": "Lemma A.1",
+      "names": [
+        "LeanPractice.PathOverlap.expected_normalized_partition_function_max_le_point_to_point_max"
+      ],
+      "page": 29,
+      "scope": "The dimension is fixed and at least three. The constant may depend on the dimension. The lemma requires a finite exponential moment at the chosen inverse temperature and the strict collision condition. The normalized weight may have infinite variance. The extra assumptions in (1.6) apply to Proposition 1.1.",
+      "title": "Comparing the maxima of two partition functions",
+      "reading": [
+        "Fix $d≥3$ and admissible $β>0$. Let $G_∞(0,0)$ be the expected number of positive-time collisions of two independent simple symmetric walks from the origin. Assume $σ(β)^2G_∞(0,0)>1$, where $σ(β)^2$ is the variance of the normalized weight and may be infinite. Assumption (1.6) is unnecessary here.",
+        "The normalized point-to-plane partition function $W_n$ is the walk expectation of the product of the normalized weights along the path up to time $n$. For the point-to-point partition function $W_n^ω(x)$, multiply that product by the indicator of $S_n=x$ before taking the expectation. The walk starts at the origin in both cases.",
+        "The expected maximum of $W_n$ over $0≤n≤N$ is at most a constant times the expected maximum of $W_n^ω(x)$ over the same times and all endpoints $x$. Both maxima are integrable. The constant may depend on the dimension and the weight law, and works for all $N≥1$.",
+        "In the submission copy, (A.4) is the bound on the maxima. The proof of Proposition 1.1 just before (A.5) explains the strict collision inequality."
+      ]
+    },
+    {
+      "id": "paper-A-2",
+      "label": "Remark A.2",
+      "names": [
+        "LeanPractice.PathOverlap.weak_disorder_at_critical_inverse_temperature"
+      ],
+      "page": 30,
+      "scope": "If the critical inverse temperature is zero, the normalized partition function at that temperature is identically one.",
+      "title": "Weak disorder at the critical inverse temperature",
+      "reading": [
+        "Under (1.6), if the critical inverse temperature $β_c$ for weak disorder is finite and admissible, weak disorder holds there. For $β_c>0$, equality of the original and annealed free energies below $β_c$, convexity of $f$ and left continuity of $λ$ give $F(β_c)=0$. Apply Proposition 1.1. If $β_c=0$, the normalized partition function equals one at every horizon."
+      ]
+    }
+  ],
+  "supplementary": [
+    {
+      "id": "comparison-1",
+      "label": "Visit probability",
+      "names": [
+        "LeanPractice.PathOverlap.Internal.LibraryComparison.library_polymerVisitProbability_eq"
+      ],
+      "reading": "Consider a simple symmetric walk from the origin in $ℤ^d$ with $d≥1$. Fix a real-valued environment, a finite horizon $N$ and an inverse temperature $β≥0$. No moment condition is required. For every site and every time $1≤k≤N$, the library and the companion give the same polymer probability of visiting that site at time $k$."
+    },
+    {
+      "id": "comparison-2",
+      "label": "Expected interval overlap",
+      "names": [
+        "LeanPractice.PathOverlap.Internal.LibraryComparison.library_expectedIntervalOverlap_eq"
+      ],
+      "reading": "Consider a simple symmetric walk from the origin in $ℤ^d$ with $d≥1$. Fix a real-valued environment, a finite horizon $N$ and an inverse temperature $β≥0$. No moment condition is required. For every interval of times from $a$ to $b$ with $1≤a≤b≤N$, the library and the companion give the same expected fraction of times at which two independent polymer paths meet."
+    },
+    {
+      "id": "comparison-3",
+      "label": "Conditional overlap",
+      "names": [
+        "LeanPractice.PathOverlap.Internal.LibraryComparison.library_conditionalOverlap_eq"
+      ],
+      "reading": "Consider a simple symmetric walk from the origin in $ℤ^d$ with $d≥1$. Fix a real-valued environment, a finite horizon $N$ and an inverse temperature $β≥0$. No moment condition is required. Fix a walk path of length $N$ and use its encoding in the library. For every interval of times from $a$ to $b$ with $1≤a≤b≤N$, the library and the companion give the same expected fraction of times at which a sampled polymer path meets the fixed path."
+    }
+  ],
+  "software_citation": {
+    "title": "Full-path overlap for directed polymers in strong disorder — Lean formalization",
+    "version": "1.0.0",
+    "authors": [
+      {
+        "family_name": "Li",
+        "given_names": "Zi'an"
+      },
+      {
+        "family_name": "Sun",
+        "given_names": "Rongfeng"
+      },
+      {
+        "family_name": "Wei",
+        "given_names": "Ran"
+      },
+      {
+        "family_name": "Zhang",
+        "given_names": "Hang"
+      }
+    ],
+    "release_doi": "10.5281/zenodo.25719596",
+    "doi_status": null,
+    "status": "Version 1.0.0",
+    "public_url": "https://github.com/DirectedPolymerLEAN/Full-Path-Overlap-Lean/releases/tag/v1.0.0"
+  },
+  "manuscript": {
+    "title": "Full-path overlap for directed polymers in strong disorder",
+    "authors": "Zi’an Li, Rongfeng Sun, Ran Wei and Hang Zhang",
+    "edition": "Submission copy checked on 29 December 2026",
+    "posted_version": null
+  },
+  "model": [
+    [
+      "Walk and disorder",
+      "A simple symmetric walk starts at the origin of $ℤ^d$, with $d≥1$. The real disorder variables $ω(k,x)$ are independent and identically distributed over times and sites. For a fixed environment and $β>0$, weight each path by the exponential of $β$ times the sum of the disorder it visits at times 1 through $N$. Dividing by the walk expectation $Z_N$ gives the polymer law. We call the law obtained by first sampling the environment and then sampling a polymer path the joint law."
+    ],
+    [
+      "Admissible inverse temperatures",
+      "Write $λ(β)=log 𝔼[e^{βω}]$ for the annealed free energy, using $ω$ for a single disorder variable. We call $β≥0$ admissible if $λ(β)<∞$. For admissible $β$, the normalized weight is $Y_β=e^{βω−λ(β)}$ and the normalized partition function is $W_N=e^{−Nλ(β)}Z_N$."
+    ],
+    [
+      "Disorder phases",
+      "At an admissible inverse temperature, $W_N$ converges almost surely as $N$ tends to infinity. In weak disorder the limit is positive almost surely. In strong disorder it is zero almost surely. The critical inverse temperature $β_c$ is the supremum of the admissible $β≥0$ at which weak disorder holds. Theorem 1.2 treats $λ(β)=∞$ as a separate case."
+    ],
+    [
+      "Assumption (1.6) and free energies",
+      "Assumption (1.6) requires mean zero, variance one and $𝔼[e^{a|ω|}]<∞$ for some $a>0$. Under (1.6) at admissible $β$, let $f_N(β)=𝔼[log Z_N]/N$ and $F_N(β)=f_N(β)−λ(β)$. Their limits are the original and normalized quenched free energies $f(β)$ and $F(β)$. An interior point has a neighborhood on which $λ$ is finite."
+    ],
+    [
+      "Three meanings of overlap",
+      "On an interval $I$ of consecutive times in $1,…,N$, the overlap of two paths is the fraction of times at which they meet. Given the environment and one fixed path $S$, the conditional overlap $r_{N,I}^ω(S)$ is the mean of that fraction when only the second path is sampled. Equivalently, average the polymer probabilities of visiting $S_k$ at time $k$ over $k∈I$."
+    ],
+    [
+      "Averaging at fixed disorder",
+      "Averaging over the first path too gives $R_{N,I}^ω$, the expected overlap of two conditionally independent polymer paths. Write $R_N^ω$ for the entire horizon. The outer expectation $𝔼$ averages over environments. With $η$ fixed, a long interval means one with $|I|≥ηN$."
+    ]
+  ],
+  "dependencies": "companion-dependencies.json",
+  "declarations": "declarations.html",
+  "math_format": "Unicode with subscript and superscript markers enclosed in dollar signs."
+}
