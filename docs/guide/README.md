@@ -176,7 +176,7 @@ import PathOverlap
 
 ## Lemma 2.3 · Few visits to very large disorder along any path (p. 8)
 
-For each environment, maximize the fraction of times with disorder above $K$ over all length-$N$ nearest-neighbor paths from the origin. The expectation of this maximum tends to zero as $K$ tends to infinity, uniformly over $N\ge 1$. This estimate only needs the independent, identically distributed real disorder.
+For each environment, maximize the fraction of times with disorder above $K$ over all length-$`N`$ nearest-neighbor paths from the origin. The expectation of this maximum tends to zero as $K$ tends to infinity, uniformly over $N\ge 1$. This estimate only needs the independent, identically distributed real disorder.
 
 ~~~lean
 import PathOverlap
@@ -189,7 +189,7 @@ import PathOverlap
 
 ## Proposition 3.1 · A strict gap between the free energy derivatives (p. 10)
 
-Assume (1.6). At any positive interior $\beta$ with $F(\beta )<0$, the right derivative of the original free energy satisfies $f'_+(\beta )<\lambda '(\beta )$. Equivalently, $F'_+(\beta )<0$. The statement does not assume differentiability of $f$ at $\beta$.
+Assume (1.6). At any positive interior $\beta$ with $F(\beta )<0$, the right derivative of the original free energy satisfies $`f'_+(\beta )<\lambda '(\beta )`$. Equivalently, $`F'_+(\beta )<0`$. The statement does not assume differentiability of $f$ at $\beta$.
 
 ~~~lean
 import PathOverlap
@@ -252,7 +252,7 @@ import PathOverlap
 
 ## Lemma 3.5 · The expected logarithm of a weighted sum (p. 14)
 
-Assume (1.6) and take the interval of inverse temperatures of Lemma 3.2. Let $\pi$ be a finite or countable probability vector and let $Y_{\beta ,i}$ be independent copies of the normalized weight. Put $Z=\sum _i \pi _iY_{\beta ,i}$ and $q_i=\pi _iY_{\beta ,i}/Z$.
+Assume (1.6) and take the interval of inverse temperatures of Lemma 3.2. Let $\pi$ be a finite or countable probability vector and let $Y_{\beta ,i}$ be independent copies of the normalized weight. Put $`Z=\sum _i \pi _iY_{\beta ,i}`$ and $`q_i=\pi _iY_{\beta ,i}/Z`$.
 
 For each $\varepsilon >0$ there is a finite $C>0$ such that $0\le - \mathbb{E} [\log  Z]\le \varepsilon +C\mathbb{E} [\sum _i q_i^2]$. The same constant works for every such vector and every $\beta$ in the interval. Almost surely $Z$ is positive and finite and the $q_i$ sum to one. Also $\mathbb{E} [Z]=1$, the logarithm is integrable and the sum of squares is at most one almost surely.
 
@@ -315,7 +315,7 @@ import PathOverlap
 
 ## Lemma 4.2 · The average disorder seen by a polymer path (p. 20)
 
-Assume (1.6) at a positive interior $\beta$. Fix $0<\eta _0\le 1$ and $\varepsilon >0$. Average the disorder visited by the sampled path on an interval $I$. Subtract $f'_+(\beta )+\varepsilon$ from this average and take the positive part. The joint expectation of the result tends to zero as $N$ tends to infinity, uniformly over $|I|\ge \eta _0N$.
+Assume (1.6) at a positive interior $\beta$. Fix $`0<\eta _0\le 1`$ and $`\varepsilon >0`$. Average the disorder visited by the sampled path on an interval $`I`$. Subtract $`f'_+(\beta )+\varepsilon`$ from this average and take the positive part. The joint expectation of the result tends to zero as $N$ tends to infinity, uniformly over $|I|\ge \eta _0N$.
 
 If $f$ is differentiable at $\beta$, the joint probability that the average differs from $f'(\beta )$ by more than $\varepsilon$ also tends to zero, with the same uniformity.
 
@@ -332,7 +332,7 @@ import PathOverlap
 
 Assume (1.6) at a positive interior $\beta$ with $F(\beta )<0$. There are $0<a<1$ and a finite $C$ depending only on dimension, $\beta$ and the disorder law.
 
-Fix $0<\eta _0\le 1$ and $0<\delta \le 1$. For each $N$, take the supremum over intervals $|I|\ge \eta _0N$ of the joint probability that $r_{N,I}^\omega (S)\le \delta$. The limit superior as $N$ tends to infinity is at most $C\delta ^a$. Here each interval gives a separate probability. Proposition 2.1 bounds the probability of the union over intervals in a different regime.
+Fix $0<\eta _0\le 1$ and $0<\delta \le 1$. For each $N$, take the supremum over intervals $`|I|\ge \eta _0N`$ of the joint probability that $`r_{N,I}^\omega (S)\le \delta`$. The limit superior as $N$ tends to infinity is at most $C\delta ^a$. Here each interval gives a separate probability. Proposition 2.1 bounds the probability of the union over intervals in a different regime.
 
 ~~~lean
 import PathOverlap
@@ -364,7 +364,7 @@ import PathOverlap
 
 Fix admissible $\beta >0$ and a Borel function $g$ with $\mathbb{E} [(1+Y_\beta )|g(\omega )|]<\infty$. Put $m_g=\mathbb{E} [Y_\beta g(\omega )]$. Let $H_{I,g}^\omega$ be the average of $g$ applied to the disorder along the sampled path on $I$.
 
-Suppose there is a single $\kappa >0$ such that, for every fixed $0<\eta _0\le 1$, the joint expectation of the positive part of $H_{I,g}^\omega - m_g+\kappa$ tends to zero as $N$ tends to infinity, uniformly over $|I|\ge \eta _0N$.
+Suppose there is a single $\kappa >0$ such that, for every fixed $`0<\eta _0\le 1`$, the joint expectation of the positive part of $`H_{I,g}^\omega - m_g+\kappa`$ tends to zero as $N$ tends to infinity, uniformly over $|I|\ge \eta _0N$.
 
 Then the bound of Proposition 4.3 holds for each fixed $\eta _0,\delta \in (0,1]$, with $a,C$ depending only on the model, $g$ and $\kappa$. The proof at the boundary of the moment domain uses a bounded observable.
 
