@@ -1,0 +1,1606 @@
+{
+  "LeanPractice.PathOverlap.weighted_sum_log_defect": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.free_energy_le_overlap_average": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.rawFiniteFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.overlap_le_neg_free_energy_deriv": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exponentialMoment": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.annealedFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPositionAt": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.polymerPathWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.partitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.polymerPathProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.polymerVisitProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.pathIntervalOverlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.conditionalOverlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expectedIntervalOverlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_visit_probability_disorder_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.large_disorder_path_fraction_tendsto_zero": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_conditional_overlap_probability_tendsto_zero": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expectedIntervalOverlap_eq_sum_polymerPathProbability_mul_conditionalOverlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_expected_interval_overlap_indicator_le_conditional_overlap_mass": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.infinite_annealed_interval_overlap_probability_tendsto_zero": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.weighted_sum_normalization_countable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.weighted_sum_log_integrable_countable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.weighted_sum_log_defect_countable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.originalFiniteFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedFiniteFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expected_full_path_overlap_le_neg_normalized_free_energy_deriv": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.neg_normalized_free_energy_le_expected_overlap_average": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.log_partition_function_integrable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.original_finite_free_energy_bounds_and_superadditivity": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_unique_original_free_energy_limit": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.originalFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.originalFreeEnergy_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedFreeEnergy_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_unique_free_energy_right_derivatives": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.strict_free_energy_derivative_gap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expected_full_path_overlap_tendsto_zero_of_normalized_free_energy_eq_zero_of_mem_interior": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.pathIntervalDisorderAverage": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.intervalPerturbedPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.originalFreeEnergyRightDerivative": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.originalFreeEnergyRightDerivative_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.interval_partition_log_ratio_tendsto_free_energy_difference": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.path_interval_disorder_upper_and_concentration": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.one_variable_weighted_disorder_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_conditional_overlap_probability_polynomial_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.interior_negative_free_energy_interval_overlap_probability_tendsto_zero": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.boundedDisorderObservable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryAnnealedFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryNormalizedWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryPartitionFunctionSegment": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryPathProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryFiniteFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryNormalizedFiniteFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryOverlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_annealed_free_energy_smooth_derivative": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_unique_auxiliary_free_energy_limit": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_normalized_weight_uniform_bounds": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryNormalizedFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryFreeEnergy_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.uniformIntegrable_auxiliaryNormalizedWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_normalized_weight_negative_log_second_moment_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.iInf_integral_sqrt_auxiliaryNormalizedWeight_pos": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_normalized_weight_log_difference_lower_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expected_auxiliary_overlap_le_neg_normalized_finite_free_energy_deriv": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_normalized_free_energy_increment_le_expected_overlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_normalized_free_energy_gap_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.strict_auxiliary_free_energy_right_derivative_gap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expected_full_path_overlap_tendsto_zero_of_normalized_free_energy_eq_zero": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliaryIntervalPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_interval_partition_log_ratio_tendsto_free_energy_difference": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.auxiliary_path_interval_observable_upper": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_conditional_overlap_probability_polynomial_bound_of_normalized_free_energy_neg": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.negative_normalized_free_energy_interval_overlap_probability_tendsto_zero": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.StrongDisorder": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.strong_disorder_iff_normalized_free_energy_neg": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.pointToPointPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedPointToPointPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_unique_normalized_partition_function_maxima": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedPartitionFunctionMax": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedPointToPointPartitionFunctionMax": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedPartitionFunctionMaxima_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedDisorderWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedDisorderWeightVariance": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalizedDisorderWeight_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkCollisionProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkCollisionGreenFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkCollisionGreenFunction_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expected_normalized_partition_function_max_le_point_to_point_max": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.uniform_normalized_partition_moment_of_variance_mul_green_le_one": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalized_free_energy_neg_of_dimension_le_two": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalized_free_energy_le_of_small_sqrt_moment": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkCollisionCount": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.uniform_walk_pinning_fractional_moment_at_collision_threshold": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.simpleWalkTransitionProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningConstrainedPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningRenewalKernel": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningRenewalWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_constrained_fractional_moments_summable_at_collision_threshold": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningPreviousMarkedTime": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningMarkedWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningRenewalConstrainedPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningVisitedBlocks": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningCoarsePartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningChangeMatrixEntry": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningBlockQuadraticForm": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningChangeEpsilon": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningChangeWeight": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.uniform_walk_pinning_block_quadratic_second_moment": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_block_quadratic_iterated_tail_limits": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningRenewalBlockProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_coarse_partition_annealed_identity": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_renewal_block_probability_bounds": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_three_dimensional_renewal_block_spacing_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_three_dimensional_change_measure_estimate": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTiltedWalkMass": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTiltedExpectation": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningConditionalRenewalExpectation": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_conditional_mean_lower_tail": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_conditional_variance_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltPairFactor": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltDensity": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltExpectation": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltEvenStartReturnProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltOddStartReturnProbability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltEvenStartGreenFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltOddStartGreenFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_two_step_tilt_green_functions_pos_finite": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walkPinningTwoStepTiltRenewalKernel": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_two_step_tilt_renewal_annealed_identity": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_two_step_tilt_green_functions_decrease": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.renewalCountLaplaceTransform": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_two_step_tilt_change_of_measure_bound": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_two_step_tilt_renewal_comparison": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.renewal_count_laplace_transform_decay": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_pinning_renewal_constrained_fractional_moments_time_window_decay": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalized_partition_one_add_moment_le_walk_pinning_moment": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalized_free_energy_neg_for_small_temperature_of_dimension_le_two": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.normalized_free_energy_le_of_temperature_le": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.finiteEnvironmentTiltDensity": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.arbitrarily_large_endpoint_tail_of_strong_disorder": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.endpoint_max_tail_restart": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.short_block_tail_of_strong_disorder": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_conditional_overlap_probability_polynomial_bound_of_path_observable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.sizeBiasedDisorderMeasure": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.sizeBiasedDisorderMeasure_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.sizeBiasedPathDisorderMeasure": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.sizeBiasedPathDisorderMeasure_map_snd": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.sizeBiasedPathDisorderMeasure_spec": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseLatticeCell": {
+    "import": "PathOverlap",
+    "axioms": []
+  },
+  "LeanPractice.PathOverlap.normalizedCoarsePartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseSpaceTimeBlock": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarsePairCoefficient": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarse_pair_coefficient_block_bounds": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarse_block_quadratic_original_moments": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_near_zero_coarse_block_quadratic_tilted_moments": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseBlockPenalty": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseBlockPenalty_original_cost": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseBlockPenalty_tilted_expectation": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseTimePairSum": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseWalkPairSum": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarse_pair_sum_bounds": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarse_walk_pair_sum_probability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarseVisitedBlockSites": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarse_visited_pair_sum": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.walk_maximal_displacement_le": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.coarse_visited_pair_sum_probability": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_near_zero_coarse_block_penalty_walk_average": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_favorite_path_enlargement": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.exists_favorite_paths": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.WeakDisorder": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.criticalInverseTemperature": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.disorder_phases_at_admissible_temperatures": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.weak_disorder_at_critical_inverse_temperature": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.lintegral_partitionFunction_and_annealedFreeEnergy": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.polymerVisitProbability_conditional_site_law": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.tendsto_single_site_disorder_density": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.small_conditional_overlap_probability_polynomial_bound_of_integrable_path_observable": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.full_path_overlap": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.neg_normalized_free_energy_le_overlap_average_of_neg": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.neg_normalized_free_energy_le_overlap_average_of_double_moment": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.bounded_disorder_free_energy_comparison_and_right_derivative": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.rescaledWalkPath": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.rescaledPolymerPathLaw": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.scaling_limit_has_atomic_marginals": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.expected_max_interval_log_ratio_error_le": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.weighted_sum_log_loss_le_truncated_quadratic": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.restored_layer_cost_and_log_loss_le_response": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.quantitative_free_energy_derivative_gap_and_comparison": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.library_pointToPlanePartitionFunction_eq_partitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.library_pointToPointPartitionFunction_eq_pointToPointPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.library_normalizedPointToPlanePartitionFunction_eq_normalizedPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.library_normalizedPointToPointPartitionFunction_eq_normalizedPointToPointPartitionFunction": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.library_collisionProbability_and_collisionGreenFunction_eq": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.library_normalizedDisorderWeightVariance_eq": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.Internal.LibraryComparison.library_polymerVisitProbability_eq": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.Internal.LibraryComparison.library_expectedIntervalOverlap_eq": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "LeanPractice.PathOverlap.Internal.LibraryComparison.library_conditionalOverlap_eq": {
+    "import": "PathOverlap",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

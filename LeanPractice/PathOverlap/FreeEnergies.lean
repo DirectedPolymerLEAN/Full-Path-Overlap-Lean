@@ -1,0 +1,5 @@
+module
+
+public import LeanPractice.PathOverlap.RevisedDefinitions
+public import LeanPractice.PathOverlap.Frozen.Revised.OriginalFiniteFreeEnergy
+public import LeanPractice.PathOverlap.Frozen.Revised.NormalizedFiniteFreeEnergy
